@@ -1,0 +1,11 @@
+MARIA HOMEM - ARQUIVOS DO SITE
+
+Extraia este ZIP mantendo a pasta assets junto de index.html, styles.css e app.js.
+Abra index.html para visualizar ou publique todos os arquivos numa hospedagem estática.
+Não é necessário instalar dependências ou executar compilação.
+
+Se mudar de domínio, atualize canonical, og:url, og:image e share-url em index.html.
+A cópia do link usa HTTPS ou localhost.
+
+Fontes DM Sans e Libre Caslon Display com licenças OFL incluídas.
+Fotografia principal: Victor Affaro / Revista FAAP, publicada no site oficial da Maria.
